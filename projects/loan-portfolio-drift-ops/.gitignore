@@ -1,0 +1,4 @@
+python/.venv/
+python/model_registry/
+**/__pycache__/
+.DS_Store
